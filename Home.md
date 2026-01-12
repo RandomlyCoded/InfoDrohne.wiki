@@ -16,10 +16,10 @@
 ## [Planung](Planung)
 
 ## [Umsetzung](Umsetzung)
-### [Chronik](Umsetzung/Chronik)
-### [Erklärung](Umsetzung/Erklärung)
-### [Reflexion](Umsetzung/Reflexion)
-### [Offene Arbeiten](Umsetzung/Offene Arbeiten)
+### [Chronik](Umsetzung#chronik-der-entwicklung)
+### [Erklärung](Umsetzung#erklärung-des-programms)
+### [Reflexion](Umsetzung#reflexion-der-arbeit)
+### [Offene Arbeiten](Umsetzung#offene-arbeiten)
 
 ## [Quellen](Quellen)
 
