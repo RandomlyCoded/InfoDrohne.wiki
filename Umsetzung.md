@@ -1,5 +1,3 @@
-# Umsetzung
-
 Bis jetzt versuchen wir nur den Code aus dem letzten Jahr zum laufen zu bringen
 Wir warten auch auf Teile, wie z.B. einen LiPo-Akku
 
