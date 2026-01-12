@@ -1,3 +1,7 @@
-# Planung
+*freestyling since 2026*
 
-- todo
+# Hardware
+# Software
+# Zeitplanung
+# Herausforderungen
+
