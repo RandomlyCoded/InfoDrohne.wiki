@@ -13,9 +13,13 @@
 
 ## Inhaltsverzeichnis
 
-## [Planung](/Planung)
+## [Planung](Planung)
 
 ## [Umsetzung](Umsetzung)
+### [Chronik](Umsetzung/Chronik)
+### [Erklärung](Umsetzung/Erklärung)
+### [Reflexion](Umsetzung/Reflexion)
+### [Offene Arbeiten](Umsetzung/Offene Arbeiten)
 
 ## [Quellen](Quellen)
 
