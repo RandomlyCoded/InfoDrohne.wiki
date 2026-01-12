@@ -14,6 +14,10 @@
 ## Inhaltsverzeichnis
 
 ### [Planung](Planung)
+#### [Hardware](Planung#hardware)
+#### [Software](Planung#software)
+#### [Zeitplanung](Planung#zeitplanung)
+#### [Herausforderungen](Planung#herausforderungen)
 
 ### [Umsetzung](Umsetzung)
 #### [Chronik](Umsetzung#chronik-der-entwicklung)
