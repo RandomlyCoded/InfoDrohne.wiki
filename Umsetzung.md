@@ -23,4 +23,9 @@ Wir warten auch auf Teile, wie z.B. einen LiPo-Akku
 # Erklärung des Programms
 # Reflexion der Arbeit
 # Offene Arbeiten
-
+- LiPo aufladen
+- neues Gehäuse drucken
+- Rotoren drucken
+- LiPo anlöten?
+- angerissenen Motor wieder anlöten
+- Fernbedienung schreiben
