@@ -14,6 +14,12 @@ Wir warten auch auf Teile, wie z.B. einen LiPo-Akku
 - Wir hassen Windows/CMD/Powershell mehr als zuvor
 - Dokumentation angefangen/Strukturiert
 
+#### 13.01.2025
+- Docs in ein Github Wiki refactored
+
+#### 15.01.2025
+- an den Docs weitergearbeitet
+
 # Erklärung des Programms
 # Reflexion der Arbeit
 # Offene Arbeiten
