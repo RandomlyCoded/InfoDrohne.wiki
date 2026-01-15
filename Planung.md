@@ -3,16 +3,16 @@
 ## 
 
 ## Do 6.3.
-    [] Puffer
+[] Puffer
 
 ## Di 10.3.
-    [] Puffer 
+[] Puffer 
 
 ## Do 12.3.
-    [] Puffer
+[] Puffer
 
 ## Fr 13.3.
-    [] Projektabgabe *hoffentlich funktionierts*
+[] Projektabgabe *hoffentlich funktionierts*
 
 # Hardware
 # Software
