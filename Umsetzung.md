@@ -20,6 +20,12 @@ Wir warten auch auf Teile, wie z.B. einen LiPo-Akku
 #### 15.01.2025
 - an den Docs weitergearbeitet
 
+#### 20.01.2025
+- Planung vorläufig fertiggestellt
+- ESP-Programmierumgebung installiert (https://github.com/espressif/esp-idf.git)
+- Hello world! ausgeführt (examples/hello_world in obigem Repo)
+- Blinky ausgeführt (examples/blink in obigem Repo)
+
 # Erklärung des Programms
 # Reflexion der Arbeit
 # Offene Arbeiten
