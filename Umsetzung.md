@@ -31,6 +31,9 @@ Wir warten auch auf Teile, wie z.B. einen LiPo-Akku
 - den ESP32 in Arduino zum laufen gebracht
 - https://docs.espressif.com/projects/arduino-esp32/en/latest/api/wifi.html#wi-fi-ap-example ausgeführt
 
+- 3d Modell für drohne gefunden und testdruck gestartet
+- 3d drucker war kaputt, ich musste reparieren :(
+
 # Erklärung des Programms
 # Reflexion der Arbeit
 # Offene Arbeiten
