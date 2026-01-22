@@ -2,12 +2,22 @@
 
 # Hardware
 # Software
+
+auf dem ESP32 soll ein HTTP-server laufen, der folgende Endpoints anbietet:
+/throttle
+/settings
+/status
+
+/throttle akzeptiert POST-Requests, bei denen im Body die werte für jeden Motor stehen (roh binär?)
+/settings akzeptiert GET-Requests und gibt Einstellungen zurück (welche wissen wir noch nicht)
+/status akzeptiert GET-Requests und gibt die aktuellen Throttle-Werte für jeden Motor und vielleicht einige Infos wie Höhe/Luftdruck? zurück
+
 # Zeitplanung
 
 ## Do 22.1.
 
 - ESP-32 ausprobieren (Blinky etc.)
-- erste Bluetoothversuche ("Hello World"/"Ping-Pong" hin- und herschicken)
+- erste WiFiversuche ("Hello World"/"Ping-Pong" hin- und herschicken)
 - LiPo/Bleiakku-Ladung sicherstellen (Ladegerät)
 
 ## Di 27.1.

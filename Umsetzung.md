@@ -26,6 +26,11 @@ Wir warten auch auf Teile, wie z.B. einen LiPo-Akku
 - Hello world! ausgeführt (examples/hello_world in obigem Repo)
 - Blinky ausgeführt (examples/blink in obigem Repo)
 
+#### 22.01.2025
+- abgerissenes Kabel wieder angelötet
+- den ESP32 in Arduino zum laufen gebracht
+- https://docs.espressif.com/projects/arduino-esp32/en/latest/api/wifi.html#wi-fi-ap-example ausgeführt
+
 # Erklärung des Programms
 # Reflexion der Arbeit
 # Offene Arbeiten
