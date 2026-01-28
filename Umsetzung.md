@@ -34,6 +34,10 @@ Wir warten auch auf Teile, wie z.B. einen LiPo-Akku
 - 3d Modell für drohne gefunden und testdruck gestartet
 - 3d drucker war kaputt, ich musste reparieren :(
 
+#### 27.01.2025
+- neues Gehäuse rausgesucht
+- Logik für die Fernbedienung implementiert
+
 # Erklärung des Programms
 # Reflexion der Arbeit
 # Offene Arbeiten
