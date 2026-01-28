@@ -38,6 +38,10 @@ Wir warten auch auf Teile, wie z.B. einen LiPo-Akku
 - neues Gehäuse rausgesucht
 - Logik für die Fernbedienung implementiert
 
+#### 29.01.2026
+- Gehäuse/Propeller gedruckt
+- Network-stack des ESP implementiert
+
 # Erklärung des Programms
 # Reflexion der Arbeit
 # Offene Arbeiten
