@@ -3,30 +3,30 @@ Wir warten auch auf Teile, wie z.B. einen LiPo-Akku
 
 # Chronik der Entwicklung
 
-#### 06.01.2025
+#### 06.01.2026
 - Code des letzten Jahres ausprobiert; hat nicht funktioniert. Die Drohne wollte nicht starten
 - ESP rausgesucht & bestellt
 
-#### 08.01.2025
+#### 08.01.2026
 - kleinere Propeller gedruckt; immer noch zu groß
 - grobe Projektstruktur; Github-Repo aufgeräumt
 - Die Drohne hat ca. 3 mal Geräusche gemacht, und ist dann nach ca. sofort wieder ausgegangen
 - Wir hassen Windows/CMD/Powershell mehr als zuvor
 - Dokumentation angefangen/Strukturiert
 
-#### 13.01.2025
+#### 13.01.2026
 - Docs in ein Github Wiki refactored
 
-#### 15.01.2025
+#### 15.01.2026
 - an den Docs weitergearbeitet
 
-#### 20.01.2025
+#### 20.01.2026
 - Planung vorläufig fertiggestellt
 - ESP-Programmierumgebung installiert (https://github.com/espressif/esp-idf.git)
 - Hello world! ausgeführt (examples/hello_world in obigem Repo)
 - Blinky ausgeführt (examples/blink in obigem Repo)
 
-#### 22.01.2025
+#### 22.01.2026
 - abgerissenes Kabel wieder angelötet
 - den ESP32 in Arduino zum laufen gebracht
 - https://docs.espressif.com/projects/arduino-esp32/en/latest/api/wifi.html#wi-fi-ap-example ausgeführt
@@ -34,7 +34,7 @@ Wir warten auch auf Teile, wie z.B. einen LiPo-Akku
 - 3d Modell für drohne gefunden und testdruck gestartet
 - 3d drucker war kaputt, ich musste reparieren :(
 
-#### 27.01.2025
+#### 27.01.2026
 - neues Gehäuse rausgesucht
 - Logik für die Fernbedienung implementiert
 
