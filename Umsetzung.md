@@ -42,6 +42,22 @@ Wir warten auch auf Teile, wie z.B. einen LiPo-Akku
 - Gehäuse/Propeller gedruckt
 - Network-stack des ESP implementiert
 
+#### 10.02.2026
+- UDP statt TCP für Verbindung genutzt
+
+#### 12.02.2026
+- erstes mal per Fernbedienung angesteuert; ESC funktionierte nicht
+
+#### 17.02.2026
+- weiter mit dem ESC experimentiert
+- temporäre Stromversorgung da LiPo fehlte
+
+#### 19.02.2026
+- einige Logikfehler korrigiert (falsche Konstanten etc.)
+- große Debugging-Session mit Oszilloskop und Multimeter
+- ESC ist durchgebrannt
+- neuer ESC bestellt
+
 # Erklärung des Programms
 # Reflexion der Arbeit
 # Offene Arbeiten
