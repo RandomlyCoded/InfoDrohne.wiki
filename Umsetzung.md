@@ -59,6 +59,13 @@ Wir warten auch auf Teile, wie z.B. einen LiPo-Akku
 - neuer ESC bestellt
 
 # Erklärung des Programms
+## Fernbedienung
+### Drone::preparePayload
+
+Ein QByteArray ist mehr oder weniger ein sicherer Buffer, der von Qt für verschiedene IO-Operationen 
+benutzt wird (z.B. Daten in einen Socket schreiben). Diese funktion formatiert mithilfe eines QDataStreams
+die Daten etc ich habe keine Zeit mehr // TODO:
+
 # Reflexion der Arbeit
 # Offene Arbeiten
 - LiPo aufladen
