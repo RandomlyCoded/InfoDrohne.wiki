@@ -68,6 +68,25 @@ Wir warten auch auf Teile, wie z.B. einen LiPo-Akku
 und "normaler" Modus: Richtung und Höhenändernung in Form von Joystick und Slider
 
 # Erklärung des Programms
+## Datenformat
+
+BTLE: 1 Service
+2 Characteristics:
+- r (commands)
+- w (debug info)
+
+format in r: 
+
+- 8 bit command (debug? 0 0 0 0 0 0 0)
+
+- jeweils 8 bit dx, dy, dz. dz ist dHöhe + 
+
+- 8 bit rz
+
+falls debug gesetzt ist:
+- jeweils 16 bit Motorleistung für jeden Motor
+
+
 ## Fernbedienung
 ### Drone::preparePayload
 
