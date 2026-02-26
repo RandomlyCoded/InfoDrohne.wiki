@@ -58,6 +58,15 @@ Wir warten auch auf Teile, wie z.B. einen LiPo-Akku
 - ESC ist durchgebrannt
 - neuer ESC bestellt
 
+#### 24.02.2026
+- versucht, eine Bluetooth-Verbindung (nicht BtLE) herzustellen; Qt weigerte sich
+
+#### 26.02.2026
+- der neue ESC ist angekommen
+- Motoren angelötet & erfolgreich angesteuert
+- Fernbedienung weiterprogrammiert: Debugmodus (Kontrolle über einzelne Motoren)
+und "normaler" Modus: Richtung und Höhenändernung in Form von Joystick und Slider
+
 # Erklärung des Programms
 ## Fernbedienung
 ### Drone::preparePayload
