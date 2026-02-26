@@ -78,8 +78,5 @@ die Daten etc ich habe keine Zeit mehr // TODO:
 # Reflexion der Arbeit
 # Offene Arbeiten
 - LiPo aufladen
-- neues Gehäuse drucken
 - Rotoren drucken
-- LiPo anlöten?
-- angerissenen Motor wieder anlöten
 - Fernbedienung schreiben
