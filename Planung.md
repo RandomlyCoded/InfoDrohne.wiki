@@ -1,22 +1,16 @@
 *freestyling since 2026*
 
 # Hardware
+
+
+
 # Software
 
-auf dem ESP32 soll ein HTTP-server laufen, der folgende Endpoints anbietet:
+Auf dem ESP soll ein ESP laufen, der eine Bluetoohverbindung annimmt. Über diese werden Steuersignale
+gesendet.
 
-/throttle
-
-/settings
-
-/status
-
-
-/throttle akzeptiert POST-Requests, bei denen im Body die werte für jeden Motor stehen (roh binär?)
-
-/settings akzeptiert GET-Requests und gibt Einstellungen zurück (welche wissen wir noch nicht)
-
-/status akzeptiert GET-Requests und gibt die aktuellen Throttle-Werte für jeden Motor und vielleicht einige Infos wie Höhe/Luftdruck? zurück
+Die Fernbedienung soll ein einfaches Programm sein, das eine Bluetoothverbindung mit dem ESP aufnimmt
+und Steuerbefehle sendet.
 
 # Zeitplanung
 
