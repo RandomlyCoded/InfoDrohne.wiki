@@ -67,6 +67,29 @@ Wir warten auch auf Teile, wie z.B. einen LiPo-Akku
 - Fernbedienung weiterprogrammiert: Debugmodus (Kontrolle über einzelne Motoren)
 und "normaler" Modus: Richtung und Höhenändernung in Form von Joystick und Slider
 
+#### 03.03.2026
+- alle Motoren außer Motor 4 lassen sich nicht mehr ansteuern
+
+#### 05.03.2026
+- die Spannung des ESP reicht anscheinend nicht aus, um den ESC zuverlässig anzusteuern. Wir haben
+3.3V auf 5V Verstärker bestellt
+
+#### 10.03.2026
+
+-?
+
+#### 12.03.2026
+
+-?
+
+#### 16.03.2026
+
+-?
+
+#### 18.03.2026
+
+-? Abgabe
+
 # Erklärung des Programms
 ## Datenformat
 
