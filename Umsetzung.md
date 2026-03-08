@@ -93,29 +93,41 @@ und "normaler" Modus: Richtung und Höhenändernung in Form von Joystick und Sli
 # Erklärung des Programms
 ## Datenformat
 
-BTLE: 1 Service
-2 Characteristics:
-- r (commands)
-- w (debug info)
+Jedes Paket besteht aus Befehl und Payload:
 
-format in r: 
+Die ersten 8 Bit sind der Befehl, der bis jetzt nur das Debugflag (highest order Bit) hat.
 
-- 8 bit command (debug? 0 0 0 0 0 0 0)
+Die Payload hängt vom Befehl ab. Falls das Debugflag nicht gesetzt ist, wird der Rest als Richtungsangabe
+interpretiert. Diese ist 6 Byte lang und besteht aus 3 Vektoren: Richtung und Drehung.
 
-- jeweils 8 bit dx, dy, dz. dz ist dHöhe + 
-
-- 8 bit rz
-
-falls debug gesetzt ist:
-- jeweils 16 bit Motorleistung für jeden Motor
-
+Falls das Debugflag gesetzt ist, werden mit den nächsten 4 Byte direkt die Motoren angesteuert.
 
 ## Fernbedienung
-### Drone::preparePayload
 
-Ein QByteArray ist mehr oder weniger ein sicherer Buffer, der von Qt für verschiedene IO-Operationen 
-benutzt wird (z.B. Daten in einen Socket schreiben). Diese funktion formatiert mithilfe eines QDataStreams
-die Daten etc ich habe keine Zeit mehr // TODO:
+Die Logik der Fernbedienung beinhaltet zwei Wichtige Klassen: `randomly::Backend` und `randomly::Drone`.
+Da alle Klassen sich im Namespace randomly befinden, lasse ich diesen ab jetzt weg.
+
+### class Backend
+Das Backend verwaltet mehrere relevante Daten, zum Beispiel den Programmzustand (Debugmodus) und die
+aktuelle Kommunikationsmethode. Außerdem werden hier Platformabhängige Flags gesetzt
+(z.B. `Qt::FramelessWindowHint`, um unter Android die Statusleiste auszublenden).
+
+### class Drone
+Drone ist eine abstrakte Klasse, die das Basismodell für alle Kommunikationswege bildet. Zum Beispiel
+werden wichtige Funktionen wie `public virtual void Drone::start()` und `public virtual void Drone::stop()`
+definiert, die bei Kommunikationswechseln aufgerufen werden. Sie sind dafür zuständig, Ressourcen freizugeben
+und die Kommunikation ordentlich zu starten.
+
+Außerdem wird `public virtual void Drone::sendCommands()` deklariert. Diese Funktion soll, wie der Name sagt, regelmäßig Befehle
+an die Drohne senden.
+
+Dafür steht eine Interne API zur Verfügung. Diese besteht bis jetzt nur aus `protected QByteArray Drone::preparePayload()`,
+welche den Befehl vorbereitet und in ein von Qt-Klassen benutzbares Format bringt.
+
+### class UdpDrone, class BtLEDrone, class BtDrone
+
+Diese Klassen sind von `Drone` abgeleitet und implementieren `start()`, `stop()` und `sendCommands()`
+für ihr jeweiliges Protokoll.
 
 # Reflexion der Arbeit
 # Offene Arbeiten
