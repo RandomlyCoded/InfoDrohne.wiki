@@ -133,4 +133,3 @@ für ihr jeweiliges Protokoll.
 # Offene Arbeiten
 - LiPo aufladen
 - Rotoren drucken
-- Fernbedienung schreiben
