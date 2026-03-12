@@ -76,11 +76,13 @@ und "normaler" Modus: Richtung und Höhenändernung in Form von Joystick und Sli
 
 #### 10.03.2026
 
--?
+- Tests mit Propellern
 
 #### 12.03.2026
 
--?
+- neue Propeller gedruckt; jetzt haben wir alle
+- die Pegelkonverter sind angekommen; damit konnten wir 3/4 Motoren zuverlässig ansteuern. Allerdings
+ist der ESC wieder kaputtgegangen; deshalb haben wir einen neuen bestellt.
 
 #### 17.03.2026
 
@@ -122,7 +124,9 @@ Außerdem wird `public virtual void Drone::sendCommands()` deklariert. Diese Fun
 sagt, regelmäßig Befehle an die Drohne senden.
 
 Dafür steht eine Interne API zur Verfügung. Diese besteht bis jetzt nur aus `protected QByteArray Drone::preparePayload()`,
-welche den Befehl vorbereitet und in ein von Qt-Klassen benutzbares Format bringt.
+welche den Befehl vorbereitet und in ein von Qt-Klassen benutzbares Format (ein `QByteArray`) bringt. Dafür benutzen wir
+einen `QDataStream`, der dafür sorgt, dass die Byteorder stimmt. Außerdem kann man mit einem `QDataStream`
+z.B. 8-Bit-Integer in ein einzelnes Byte schreiben.
 
 ### class UdpDrone, class BtLEDrone, class BtDrone
 
@@ -130,6 +134,14 @@ Diese Klassen sind von `Drone` abgeleitet und implementieren `start()`, `stop()`
 für ihr jeweiliges Protokoll.
 
 # Reflexion der Arbeit
+
+Wir haben viel zu wenig eingeplant, dass Hardware kaputt geht. Alleine dadurch, dass 2 ESCs durchgebrannt
+sind, haben wir 3 Wochen verloren.
+
+Wir hätten vielleicht auch mehr Dokumentationen lesen sollen; dann wäre uns vielleicht auch früher
+aufgefallen, dass wir einen Pegelkonverter als Schnittstelle zwischen ESC und ESP brauchen.
+
 # Offene Arbeiten
 - LiPo aufladen
 - Rotoren drucken
+- neuer ESC
