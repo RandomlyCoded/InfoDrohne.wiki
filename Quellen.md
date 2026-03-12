@@ -6,4 +6,6 @@
 
 # gekaufte Teile
 
+https://documentation.espressif.com/esp32-wroom-32e_esp32-wroom-32ue_datasheet_en.pdf
+
 **WIP**
