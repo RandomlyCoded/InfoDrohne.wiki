@@ -71,8 +71,8 @@ und "normaler" Modus: Richtung und Höhenändernung in Form von Joystick und Sli
 - alle Motoren außer Motor 4 lassen sich nicht mehr ansteuern
 
 #### 05.03.2026
-- die Spannung des ESP reicht anscheinend nicht aus, um den ESC zuverlässig anzusteuern. Wir haben
-3.3V auf 5V Verstärker bestellt
+- die Spannung des ESP reicht anscheinend nicht aus, um den ESC zuverlässig anzusteuern. Wir haben mehrere
+3.3V auf 5V Pegelkonverter bestellt
 
 #### 10.03.2026
 
@@ -118,8 +118,8 @@ werden wichtige Funktionen wie `public virtual void Drone::start()` und `public 
 definiert, die bei Kommunikationswechseln aufgerufen werden. Sie sind dafür zuständig, Ressourcen freizugeben
 und die Kommunikation ordentlich zu starten.
 
-Außerdem wird `public virtual void Drone::sendCommands()` deklariert. Diese Funktion soll, wie der Name sagt, regelmäßig Befehle
-an die Drohne senden.
+Außerdem wird `public virtual void Drone::sendCommands()` deklariert. Diese Funktion soll, wie der Name
+sagt, regelmäßig Befehle an die Drohne senden.
 
 Dafür steht eine Interne API zur Verfügung. Diese besteht bis jetzt nur aus `protected QByteArray Drone::preparePayload()`,
 welche den Befehl vorbereitet und in ein von Qt-Klassen benutzbares Format bringt.
