@@ -161,3 +161,14 @@ aufgefallen, dass wir einen Pegelkonverter als Schnittstelle zwischen ESC und ES
 - LiPo aufladen
 - Rotoren drucken
 - neuer ESC
+
+
+# Messwerte
+
+bei 18V
+
+Basislast: 0.055 A
+
+Ein Motor auf 100%: 1.25 A
+
+alle bei 50%: 2.675 A
