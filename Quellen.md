@@ -12,6 +12,4 @@
 
 >https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32/esp32-devkitc/user_guide.html
 
-
 **Motoren**: https://www.amazon.de/dp/B0D1Q9ZZZR
-**WIP**
