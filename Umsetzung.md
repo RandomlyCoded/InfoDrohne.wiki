@@ -137,7 +137,7 @@ definiert, die bei Kommunikationswechseln aufgerufen werden. Sie sind dafür zus
 und die Kommunikation ordentlich zu starten.
 
 Außerdem wird `public virtual void Drone::sendCommands()` deklariert. Diese Funktion soll, wie der Name
-sagt, regelmäßig Befehle an die Drohne senden.
+sagt, Befehle an die Drohne senden.
 
 Dafür steht eine Interne API zur Verfügung. Diese besteht bis jetzt nur aus `protected QByteArray Drone::preparePayload()`,
 welche den Befehl vorbereitet und in ein von Qt-Klassen benutzbares Format (ein `QByteArray`) bringt. Dafür benutzen wir
