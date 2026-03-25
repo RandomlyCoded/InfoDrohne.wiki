@@ -2,7 +2,16 @@
 
 # Hardware
 
+Die Schaltung besteht hauptsächlich aus zwei Platinen: dem ESC und dem ESP.
+Der ESP ist für die Verbindung und Kontrolle der Drohne zuständig, wofür er PWM-Signale an den ESC 
+schickt. Der ESC fungiert als Motortreiber, er wandelt also die PWM-Signale des ESP in 3-Phasen-Strom
+für die Motoren um und verstärkt die Spannung. Der ESC ist auch die Schnittstelle zwischen dem LiPo-Akku
+und der Schaltung. Da er aber an den Ausgangpins für den Controller die gleiche Spannung wie an der
+Batterie abgibt (12-16V), müssen wir noch einen Buck Converter dazwischenschalten, der diese hohe
+Spannung auf ein ESP-verträgliches Niveau (5V) absenkt.
 
+Am Ende sollen alle Verbindungen festgelötet werden, um das Breadboard an Gewicht einzusparen und
+die Verbindungssicherheit zu erhöhen.
 
 # Software
 
