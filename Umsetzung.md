@@ -97,12 +97,28 @@ ist der ESC wieder kaputtgegangen; deshalb haben wir einen neuen bestellt.
 
 Jedes Paket besteht aus Befehl und Payload:
 
-Die ersten 8 Bit sind der Befehl, der bis jetzt nur das Debugflag (highest order Bit) hat.
+Die ersten 8 Bit sind der Befehl, wobei die einzelnen Befehle per enum als Konstanten definiert sind.
 
-Die Payload hängt vom Befehl ab. Falls das Debugflag nicht gesetzt ist, wird der Rest als Richtungsangabe
-interpretiert. Diese ist 6 Byte lang und besteht aus 3 Vektoren: Richtung und Drehung.
+Die Payload hängt vom Befehl ab. Einige Befehle (z.B. `OptionSelectBtC`) benötigen keine weiteren Daten,
+weshalb diese Pakete 1 Byte lang sind.
 
-Falls das Debugflag gesetzt ist, werden mit den nächsten 4 Byte direkt die Motoren angesteuert.
+Andere Befehle, wie `DebugEnableLogging`, haben ein einziges Payload-Byte, welches das Logging über die
+Serielle Schnittstelle kontrolliert.
+
+`DebugSetThrottle` hat 4 Byte, die jeweils die gewünschte Auslastung eines einzelnen Motors definieren.
+
+Die Payload von `SetMotionVectors` ist 6 Bytes lang und besteht aus 3 Vektoren: Richtung und Drehung.
+
+## ESP32
+
+Der ESP32 muss einige wichtige Sachen machen: die BLE-Characteristic definieren, den Advertising-Modus
+starten und einen UDP-Server starten. Damit die Drohne eine feste IP hat, öffnet der ESP auch sein eigenes
+WLAN.
+
+Die Ansteuerung der Motoren erfolgt über LEDC, da der ESP32-S3 die Standard-Arduinofunktionen wie
+`analogWrite` nicht unterstützt. LEDC generiert PWM-Signale und wird so konfiguriert, dass es mit einer
+Frequenz von 50 Hz arbeitet. Der ESC erwartet 1 - 2 ms lange Impulse, wobei 1 ms 0% Auslastung und 2 ms
+100% Auslastung des entsprechenden Motors bedeuten.
 
 ## Fernbedienung
 
