@@ -6,11 +6,14 @@
 
 # Software
 
-Auf dem ESP soll ein ESP laufen, der eine Bluetoohverbindung annimmt. Über diese werden Steuersignale
-gesendet.
+Auf dem ESP soll ein Programm laufen, das eine Bluetooth-Low-Energy-Characteristic bereitstellt. Über
+diese werden Steuerbefehle gesendet.
 
-Die Fernbedienung soll ein einfaches Programm sein, das eine Bluetoothverbindung mit dem ESP aufnimmt
-und Steuerbefehle sendet.
+Als Backup soll ein UDP-Server laufen, der die gleichen Befehle annimmt.
+
+
+Die Fernbedienung soll ein einfaches Programm sein, das eine Bluetooth-Low-Energy-Verbindung mit dem
+ESP aufnimmt und Steuerbefehle sendet.
 
 # Zeitplanung
 
